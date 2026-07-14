@@ -1,0 +1,64 @@
+[
+  {
+    "label": "Profile",
+    "value": "profile",
+    "icon": {
+      "library": "materialSymbols",
+      "name": "person",
+      "filled": true
+    }
+  },
+  {
+    "label": "Settings",
+    "value": "settings",
+    "icon": {
+      "library": "lucide",
+      "name": "Settings"
+    },
+    "children": [
+      {
+        "label": "Account",
+        "value": "account",
+        "icon": {
+          "library": "material",
+          "name": "account_circle"
+        }
+      },
+      {
+        "label": "Theme",
+        "value": "theme",
+        "icon": {
+          "library": "phosphor",
+          "name": "Palette"
+        },
+        "children": [
+          {
+            "label": "Light",
+            "value": "light",
+            "icon": {
+              "library": "lucide",
+              "name": "Sun"
+            }
+          },
+          {
+            "label": "Dark",
+            "value": "dark",
+            "icon": {
+              "library": "lucide",
+              "name": "Moon"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Support",
+    "value": "support",
+    "icon": {
+      "library": "material",
+      "name": "help_outline"
+    }
+  }
+  
+]

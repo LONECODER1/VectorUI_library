@@ -1,0 +1,97 @@
+/* Button Base */
+.vui-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+  border: 1px solid transparent;
+  outline: none;
+  font-family: inherit;
+}
+
+.vui-btn:disabled,
+.vui-btn--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Button Sizes */
+.vui-btn--sm {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.vui-btn--md {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.vui-btn--lg {
+  padding: 0.625rem 1.25rem;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+/* Button Variants */
+.vui-btn--primary {
+  background-color: #6366f1;
+  color: #ffffff;
+  border-color: #6366f1;
+}
+
+.vui-btn--primary:hover:not(:disabled) {
+  background-color: #4f46e5;
+  border-color: #4f46e5;
+}
+
+.vui-btn--secondary {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  border-color: #f3f4f6;
+}
+
+.vui-btn--secondary:hover:not(:disabled) {
+  background-color: #e5e7eb;
+  border-color: #e5e7eb;
+}
+
+.vui-btn--outline {
+  background-color: transparent;
+  color: #6366f1;
+  border-color: #6366f1;
+}
+
+.vui-btn--outline:hover:not(:disabled) {
+  background-color: #eef2ff;
+}
+
+.vui-btn--ghost {
+  background-color: transparent;
+  color: #4b5563;
+  border-color: transparent;
+}
+
+.vui-btn--ghost:hover:not(:disabled) {
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+
+/* Loading Spinner */
+.vui-btn__spinner {
+  animation: vui-spin 1s linear infinite;
+}
+
+@keyframes vui-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

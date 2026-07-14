@@ -1,0 +1,324 @@
+/* src/components/AvatarCard/styles/AvatarCard.css */
+.vui-avatar-card {
+  padding: 24px 20px;
+  width: 280px;
+  box-sizing: border-box;
+  color: #ffffff;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+.vui-avatar-card__accent-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+}
+.vui-avatar-card__profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.vui-avatar-card__avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+.vui-avatar-card__name {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 3px;
+  color: #ffffff;
+}
+.vui-avatar-card__role {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 20px;
+}
+.vui-avatar-card__bio {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.45);
+  text-align: center;
+  line-height: 1.6;
+  margin: 0 0 18px 0;
+  padding: 0 4px;
+}
+.vui-avatar-card__stats {
+  display: flex;
+  justify-content: space-around;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  padding: 12px 8px;
+  margin-bottom: 16px;
+}
+.vui-avatar-card__stat-item {
+  text-align: center;
+}
+.vui-avatar-card__stat-value {
+  font-size: 18px;
+  font-weight: 800;
+  color: #ffffff;
+}
+.vui-avatar-card__stat-label {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.4);
+  margin-top: 2px;
+}
+.vui-avatar-card__follow-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* src/components/Button/styles/Button.css */
+.vui-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+  border: 1px solid transparent;
+  outline: none;
+  font-family: inherit;
+}
+.vui-btn:disabled,
+.vui-btn--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.vui-btn--sm {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.vui-btn--md {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.vui-btn--lg {
+  padding: 0.625rem 1.25rem;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+.vui-btn--primary {
+  background-color: #6366f1;
+  color: #ffffff;
+  border-color: #6366f1;
+}
+.vui-btn--primary:hover:not(:disabled) {
+  background-color: #4f46e5;
+  border-color: #4f46e5;
+}
+.vui-btn--secondary {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  border-color: #f3f4f6;
+}
+.vui-btn--secondary:hover:not(:disabled) {
+  background-color: #e5e7eb;
+  border-color: #e5e7eb;
+}
+.vui-btn--outline {
+  background-color: transparent;
+  color: #6366f1;
+  border-color: #6366f1;
+}
+.vui-btn--outline:hover:not(:disabled) {
+  background-color: #eef2ff;
+}
+.vui-btn--ghost {
+  background-color: transparent;
+  color: #4b5563;
+  border-color: transparent;
+}
+.vui-btn--ghost:hover:not(:disabled) {
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+.vui-btn__spinner {
+  animation: vui-spin 1s linear infinite;
+}
+@keyframes vui-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* src/components/Card/styles/Card.css */
+.vui-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  width: 260px;
+  box-sizing: border-box;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  color: #1f2937;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+.vui-card--clickable {
+  cursor: pointer;
+}
+.vui-card--clickable:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+}
+.vui-card__accent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  border-radius: 0.75rem 0.75rem 0 0;
+  background-color: #1d9e75;
+}
+.vui-card__icon-container {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  margin-bottom: 14px;
+  background-color: #e1f5ee;
+  color: #1d9e75;
+}
+.vui-card__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 6px 0;
+  line-height: 1.25;
+}
+.vui-card__description {
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0 0 16px 0;
+  flex-grow: 1;
+}
+.vui-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  padding-top: 12px;
+  margin-top: auto;
+}
+.vui-card__tag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 9999px;
+  background-color: #e1f5ee;
+  color: #0f6e56;
+}
+.vui-card__arrow {
+  font-size: 14px;
+  color: #9ca3af;
+  transition: transform 0.2s ease;
+}
+.vui-card--clickable:hover .vui-card__arrow {
+  transform: translateX(3px);
+}
+.vui-card--primary {
+  background-color: #1e1b4b;
+  color: #f9fafb;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+.vui-card--primary .vui-card__title {
+  color: #ffffff;
+}
+.vui-card--primary .vui-card__description {
+  color: #9ca3af;
+}
+.vui-card--primary .vui-card__footer {
+  border-top-color: rgba(255, 255, 255, 0.08);
+}
+.vui-card--primary .vui-card__icon-container {
+  background-color: rgba(99, 102, 241, 0.15);
+  color: #818cf8;
+}
+.vui-card--primary .vui-card__accent {
+  background-color: #6366f1;
+}
+.vui-card--outline {
+  background-color: transparent;
+  border: 2px dashed #6366f1;
+  color: #f3f4f6;
+}
+.vui-card--outline .vui-card__title {
+  color: #ffffff;
+}
+.vui-card--outline .vui-card__description {
+  color: #9ca3af;
+}
+.vui-card--outline .vui-card__icon-container {
+  background-color: rgba(99, 102, 241, 0.1);
+  color: #6366f1;
+}
+.vui-card--outline .vui-card__accent {
+  background-color: #6366f1;
+}
+.vui-card--glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #f3f4f6;
+}
+.vui-card--glass .vui-card__title {
+  color: #ffffff;
+}
+.vui-card--glass .vui-card__description {
+  color: #9ca3af;
+}
+.vui-card--glass .vui-card__icon-container {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #e5e7eb;
+}
+.vui-card--glass .vui-card__accent {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+.vui-card--glass .vui-card__footer {
+  border-top-color: rgba(255, 255, 255, 0.08);
+}
